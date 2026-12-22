@@ -27,7 +27,7 @@ export const LENSES = {
     dimPenalty: 0.08,                    // AUTHORED
     veil: 0,                             // AUTHORED contrast loss
     halo: { glow: 0.55, rings: 0, star: 0.35 }, // AUTHORED
-    oneLine: 'Sharp far vision. Most people use glasses for the computer and for reading.',
+    oneLine: 'Sharp distance vision. Most people use glasses for intermediate and near.',
     facts: [
       { n: 65, text: 'wore near glasses most or all of the time' },
       { n: 32, text: 'noticed halos at least rarely' },
@@ -42,7 +42,7 @@ export const LENSES = {
     dimPenalty: 0.08,
     veil: 0,
     halo: { glow: 0.55, rings: 0, star: 0.35 },
-    oneLine: 'A monofocal that also corrects astigmatism. Far vision is sharper without glasses; reading glasses are still expected.',
+    oneLine: 'A monofocal that also corrects astigmatism. Distance vision is sharper without glasses; reading glasses are still expected.',
     facts: [
       { n: 72, c: 50, text: 'ended within 0.50 D of the astigmatism target', cLabel: 'without a toric lens' },
       { n: 44, c: 24, text: 'saw 20/20 or better at distance without glasses', cLabel: 'without a toric lens' },
@@ -57,7 +57,7 @@ export const LENSES = {
     dimPenalty: 0.10,
     veil: 0.02,
     halo: { glow: 0.65, rings: 0, star: 0.45 },
-    oneLine: 'Far vision close to a monofocal, with clearer arm\u2019s-length vision. Small print usually still needs readers.',
+    oneLine: 'Distance vision close to a monofocal, with clearer intermediate vision. Small print usually still needs readers.',
     facts: [
       { n: 41, c: 65, text: 'wore near glasses most or all of the time', cLabel: 'with a monofocal' },
       { n: 27, c: 32, text: 'noticed halos at least rarely', cLabel: 'with a monofocal' },
@@ -73,7 +73,7 @@ export const LENSES = {
     dimPenalty: 0.12,
     veil: 0.07,
     halo: { glow: 0.8, rings: 1, star: 0.85 },
-    oneLine: 'Far, arm\u2019s-length and reading vision, usually without glasses. Rings and starbursts around lights at night are common.',
+    oneLine: 'Distance, intermediate and near vision, usually without glasses. Rings and starbursts around lights at night are common.',
     facts: [
       { n: 81, c: 8, text: 'said they never needed glasses', cLabel: 'with a monofocal' },
       { n: 43, c: 9, text: 'rated starbursts moderate or severe', cLabel: 'with a monofocal' },

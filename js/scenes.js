@@ -55,9 +55,8 @@ function dashboard(night) {
   };
 }
 
-function phone(night) {
+function phone(night, d = 0.5) {
   return (ctx, W, H, ppa) => {
-    const d = 0.4;
     ctx.fillStyle = night ? '#0d0f12' : '#f3f4f6'; ctx.fillRect(0, 0, W, H);
     const ink = night ? '#e9edf1' : '#14171a', sub = night ? '#9aa4ad' : '#5d6670';
     text(ctx, 'Anna', 60, 110, am(1.5, d) * ppa, { color: ink, weight: 700 });
@@ -70,6 +69,21 @@ function phone(night) {
     text(ctx, 'Turn left on Maple Ave in 400 ft', 60, 660, am(1.0, d) * ppa, { color: sub });
     text(ctx, 'Battery 23% \u00b7 Wi-Fi off', 60, 725, am(0.8, d) * ppa, { color: sub });
   };
+}
+
+function ingredients(ctx, W, H, ppa) {
+  const d = 0.4;
+  ctx.fillStyle = '#c9d8c0'; ctx.fillRect(0, 0, W, H);
+  rr(ctx, 40, 40, W - 80, H - 80, 10, '#fbfbf7');
+  text(ctx, 'Nutrition Facts', 76, 150, am(1.6, d) * ppa, { color: '#111', weight: 800 });
+  ctx.fillStyle = '#111'; ctx.fillRect(76, 178, W - 152, 10);
+  text(ctx, 'Serving size 2/3 cup (55 g)', 76, 262, am(1.1, d) * ppa, { color: '#111' });
+  text(ctx, 'Sodium 160 mg \u00b7 Sugars 12 g', 76, 340, am(1.1, d) * ppa, { color: '#111' });
+  ctx.fillRect(76, 372, W - 152, 4);
+  text(ctx, 'INGREDIENTS: Whole grain oats, sugar,', 76, 440, am(0.8, d) * ppa, { color: '#222' });
+  text(ctx, 'almonds, canola oil, rice flour, honey,', 76, 496, am(0.8, d) * ppa, { color: '#222' });
+  text(ctx, 'salt, natural flavor, vitamin E.', 76, 552, am(0.8, d) * ppa, { color: '#222' });
+  text(ctx, 'CONTAINS ALMONDS. Lot 24B-0917 \u00b7 Best by 03 2028', 76, 640, am(0.65, d) * ppa, { color: '#444' });
 }
 
 function tv(ctx, W, H, ppa) {
@@ -248,33 +262,33 @@ export const SCENES = {
   day: {
     name: 'Out and about', sub: 'Daylight', backdrop: bdDay,
     cards: [
-      { id: 'sign', label: 'Street sign', where: 'far \u00b7 across the intersection', dist: 25, patch: 250, paint: streetSign },
-      { id: 'dash', label: 'Dashboard', where: 'arm\u2019s length \u00b7 28 in', dist: 0.7, patch: 400, paint: dashboard(false) },
-      { id: 'phone', label: 'Phone', where: 'near \u00b7 16 in', dist: 0.4, patch: 300, paint: phone(false) },
+      { id: 'sign', label: 'Street sign', zone: 'Distance', where: 'across the intersection', dist: 25, patch: 250, paint: streetSign },
+      { id: 'phone', label: 'Phone', zone: 'Intermediate', where: '20 in', dist: 0.5, patch: 300, paint: phone(false) },
+      { id: 'label', label: 'Ingredients label', zone: 'Near', where: '16 in', dist: 0.4, patch: 300, paint: ingredients },
     ],
   },
   home: {
     name: 'At home', sub: 'Room light', backdrop: bdHome,
     cards: [
-      { id: 'tv', label: 'Television', where: 'far \u00b7 10 ft across the room', dist: 3, patch: 400, paint: tv },
-      { id: 'pc', label: 'Computer', where: 'arm\u2019s length \u00b7 26 in', dist: 0.66, patch: 400, paint: computer },
-      { id: 'pills', label: 'Pill bottle', where: 'near \u00b7 16 in', dist: 0.4, patch: 300, paint: pills },
+      { id: 'tv', label: 'Television', zone: 'Distance', where: '10 ft across the room', dist: 3, patch: 400, paint: tv },
+      { id: 'pc', label: 'Computer', zone: 'Intermediate', where: '26 in', dist: 0.66, patch: 400, paint: computer },
+      { id: 'pills', label: 'Pill bottle', zone: 'Near', where: '16 in', dist: 0.4, patch: 300, paint: pills },
     ],
   },
   dinner: {
     name: 'Restaurant', sub: 'Dim light', dim: true, backdrop: bdRestaurant,
     cards: [
-      { id: 'board', label: 'Specials board', where: 'far \u00b7 13 ft', dist: 4, patch: 300, paint: specials },
-      { id: 'wine', label: 'Wine list on the table', where: 'arm\u2019s length \u00b7 26 in', dist: 0.66, patch: 400, paint: wineList },
-      { id: 'menu', label: 'Menu', where: 'near \u00b7 16 in', dist: 0.4, patch: 300, paint: menu },
+      { id: 'board', label: 'Specials board', zone: 'Distance', where: '13 ft', dist: 4, patch: 300, paint: specials },
+      { id: 'wine', label: 'Wine list on the table', zone: 'Intermediate', where: '26 in', dist: 0.66, patch: 400, paint: wineList },
+      { id: 'menu', label: 'Menu', zone: 'Near', where: '16 in', dist: 0.4, patch: 300, paint: menu },
     ],
   },
   night: {
     name: 'Night driving', sub: 'Dark, oncoming lights', dim: true, night: true, backdrop: bdNight, lights: NIGHT_LIGHTS,
     cards: [
-      { id: 'hwy', label: 'Highway sign', where: 'far \u00b7 200 ft', dist: 60, patch: 250, paint: highwaySign },
+      { id: 'hwy', label: 'Highway sign', zone: 'Distance', where: '200 ft', dist: 60, patch: 250, paint: highwaySign },
       null, // centre left open for the road and oncoming lights
-      { id: 'dashn', label: 'Dashboard', where: 'arm\u2019s length \u00b7 28 in', dist: 0.7, patch: 400, paint: dashboard(true) },
+      { id: 'dashn', label: 'Dashboard', zone: 'Intermediate', where: '28 in', dist: 0.7, patch: 400, paint: dashboard(true) },
     ],
   },
 };

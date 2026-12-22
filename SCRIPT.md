@@ -14,6 +14,16 @@ Your words:
 
 > _(to write)_
 
+## Three zones of vision  `zones`
+
+Outline:
+- Distance, intermediate and near, with everyday examples of each.
+- Computer use can be more demanding than typical intermediate tasks.
+
+Your words:
+
+> I like my patients to think of vision in three zones. Distance typically means watching TV, looking across a room, or anything outdoors, such as hiking, driving or sports. Near is a second category of vision, which involves reading, especially with your arms at 90 degrees, and looking at labels with small fonts, such as serial numbers, pill bottles or small ingredients. Intermediate is the third category. This includes countertop-level vision, such as chopping vegetables, and dashboard level in your car. It often includes checking your phone, as most people don’t do that with their arms very close. It can include computer use, but some forms of computer vision are more stringent than typical intermediate use.
+
 ## What this headset can and cannot show  `limits`
 
 Outline:
@@ -36,7 +46,7 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> If you have low astigmatism, a monofocal lens will work very precisely for one of the three zones.
 
 ## Toric  `lens.toric`
 
@@ -62,7 +72,7 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> The PureSee extended depth of focus implant will often give you two of the three zones.
 
 ## Trifocal  `lens.tri`
 
@@ -81,8 +91,8 @@ Your words:
 
 Outline:
 - Street sign crisp.
-- Dashboard soft but usable.
-- Phone needs readers.
+- Phone soft.
+- Ingredients label needs readers.
 
 Your words:
 
@@ -102,8 +112,8 @@ Your words:
 
 Outline:
 - Sign close to monofocal.
-- Dashboard clearer.
-- Phone readable for larger text; small text may need readers.
+- Phone clearer.
+- Ingredients label: small print may need readers.
 
 Your words:
 
@@ -112,7 +122,7 @@ Your words:
 ## Out and about · trifocal  `day.tri`
 
 Outline:
-- Sign, dashboard and phone all in focus.
+- Sign, phone and ingredients label all in focus.
 - Slightly less contrast than a monofocal.
 
 Your words:

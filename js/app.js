@@ -91,7 +91,7 @@ function groups() {
     { label: 'Rotate \u2212', act: () => { state.rot = Math.max(0, state.rot - 5); state.toricOn = true; } },
     { label: `${state.rot}\u00b0 off axis`, info: true },
     { label: 'Rotate +', act: () => { state.rot = Math.min(30, state.rot + 5); state.toricOn = true; } } ] });
-  g.push({ title: 'Narration', items: [['intro', 'Welcome'], ['limits', 'About this headset'], ['lens', 'This lens'], ['scene', 'This scene'], ['closing', 'Next steps']]
+  g.push({ title: 'Narration', items: [['intro', 'Welcome'], ['zones', 'Three zones'], ['limits', 'About this headset'], ['lens', 'This lens'], ['scene', 'This scene'], ['closing', 'Next steps']]
     .map(([id, label]) => ({ label, active: state.narr === id, act: set('narr', id) })) });
   return g;
 }
@@ -151,7 +151,7 @@ function renderCard(card) {
   const l = card.lab.getContext('2d');
   l.fillStyle = '#0b0d10'; l.fillRect(0, 0, 1024, 150);
   l.font = `700 54px ${FONT}`; l.fillStyle = '#f2f4f6'; l.textBaseline = 'alphabetic'; l.textAlign = 'left'; l.fillText(def.label, 26, 66);
-  l.font = `500 36px ${FONT}`; l.fillStyle = '#aeb6bf'; l.fillText(`${def.where} \u00b7 shown enlarged`, 26, 122);
+  l.font = `500 36px ${FONT}`; l.fillStyle = '#aeb6bf'; l.fillText(`${def.zone} \u00b7 ${def.where} \u00b7 shown enlarged`, 26, 122);
   l.textAlign = 'right'; l.font = `600 40px ${FONT}`; l.fillStyle = '#f0c36a';
   l.fillText(`about ${snellen(shown)}${state.glasses && def.dist < 1 ? ' with readers' : ''}`, 998, 66);
   card.label.userData.tex.needsUpdate = true;
@@ -217,8 +217,9 @@ function drawCaption() {
   c.fillStyle = 'rgba(11,13,16,.92)'; c.fillRect(0, 0, 1600, 300);
   c.textAlign = 'left'; c.textBaseline = 'alphabetic';
   if (p.words) {
-    c.font = `500 44px ${FONT}`; c.fillStyle = '#f2f4f6';
-    wrap(c, p.words, 1520).slice(0, 5).forEach((ln, i) => c.fillText(ln, 40, 70 + i * 54));
+    c.fillStyle = '#f2f4f6'; let fs = 44, lines;
+    do { c.font = `500 ${fs}px ${FONT}`; lines = wrap(c, p.words, 1520); fs -= 2; } while (lines.length * (fs + 2) * 1.22 > 270 && fs > 20);
+    lines.forEach((ln, i) => c.fillText(ln, 40, 22 + (i + 0.8) * (fs + 2) * 1.22));
   } else {
     c.font = `600 34px ${FONT}`; c.fillStyle = '#f0c36a'; c.fillText(`${p.title} \u2014 your words go here. Outline:`, 40, 56);
     c.font = `400 32px ${FONT}`; c.fillStyle = '#d5dae0'; let y = 104;
@@ -227,11 +228,10 @@ function drawCaption() {
   capMesh.userData.tex.needsUpdate = true;
   const el = document.getElementById('caption');
   el.replaceChildren();
-  if (p.words) el.append(Object.assign(document.createElement('p'), { className: 'words', textContent: p.words }));
-  else {
-    el.append(Object.assign(document.createElement('p'), { className: 'todo', textContent: `${p.title} \u2014 your words go here. Outline to cover:` }));
-    const ul = document.createElement('ul'); p.cover.forEach((t) => ul.append(Object.assign(document.createElement('li'), { textContent: t }))); el.append(ul);
-  }
+  // On the page: your words first, then the outline as a working note. The headset shows only your words.
+  el.append(Object.assign(document.createElement('p'), p.words ? { className: 'words', textContent: p.words } : { className: 'todo', textContent: `${p.title} \u2014 your words go here.` }));
+  el.append(Object.assign(document.createElement('p'), { className: 'note', textContent: 'Outline (not shown to patients):' }));
+  const ul = document.createElement('ul'); p.cover.forEach((t) => ul.append(Object.assign(document.createElement('li'), { textContent: t }))); el.append(ul);
 }
 
 let panelHits = [], hover = -1;

@@ -10,7 +10,7 @@
 // Figures come from FDA approval summaries: PureSee P980040/S176, original PanOptix
 // P040020/S087 (PanOptix Pro has no separate FDA trial data), and the TECNIS Toric study.
 
-const c = (id, title, cover) => ({ id, title, cover, words: '', audio: false });
+const c = (id, title, cover, words = '') => ({ id, title, cover, words, audio: false });
 
 export const SCRIPT = [
   c('intro', 'Welcome', [
@@ -19,6 +19,10 @@ export const SCRIPT = [
     'These are illustrations of what people typically describe, not a preview of their own eyes.',
     'There is no wrong choice; the standard lens is a good lens and is always available.',
   ]),
+  c('zones', 'Three zones of vision', [
+    'Distance, intermediate and near, with everyday examples of each.',
+    'Computer use can be more demanding than typical intermediate tasks.',
+  ], 'I like my patients to think of vision in three zones. Distance typically means watching TV, looking across a room, or anything outdoors, such as hiking, driving or sports. Near is a second category of vision, which involves reading, especially with your arms at 90 degrees, and looking at labels with small fonts, such as serial numbers, pill bottles or small ingredients. Intermediate is the third category. This includes countertop-level vision, such as chopping vegetables, and dashboard level in your car. It often includes checking your phone, as most people don\u2019t do that with their arms very close. It can include computer use, but some forms of computer vision are more stringent than typical intermediate use.'),
   c('limits', 'What this headset can and cannot show', [
     'The headset is less sharp than a healthy eye, so small details are shown enlarged.',
     'They are looking through their own cataract today, which adds blur and glare of its own.',
@@ -31,7 +35,7 @@ export const SCRIPT = [
     'Expect sharp far vision; glasses for the computer and for reading.',
     'FDA control-arm data: about 65 in 100 wore near glasses most or all of the time.',
     'Night symptoms still happen: about 32 in 100 noticed halos at least rarely.',
-  ]),
+  ], 'If you have low astigmatism, a monofocal lens will work very precisely for one of the three zones.'),
   c('lens.toric', 'Toric', [
     'What astigmatism is, in your words, and that this lens corrects it inside the eye.',
     'About 72 in 100 ended within half a dioptre of target, against 50 in 100 without a toric.',
@@ -45,7 +49,7 @@ export const SCRIPT = [
     'Small print: about 41 in 100 still wore near glasses most or all of the time (65 in 100 with a monofocal).',
     'Night symptoms were similar to a monofocal in the trial; dim-light vision was a little weaker.',
     'Do not promise freedom from glasses or no halos. Extra cost is not covered by insurance.',
-  ]),
+  ], 'The PureSee extended depth of focus implant will often give you two of the three zones.'),
   c('lens.tri', 'Trifocal', [
     'Splits light into far, arm\u2019s-length and reading focus.',
     'About 81 in 100 said they never needed glasses (8 in 100 with a monofocal).',
@@ -55,10 +59,10 @@ export const SCRIPT = [
   ]),
 
   // Scene by lens. Keep each to two or three sentences.
-  c('day.mono', 'Out and about \u00b7 monofocal', ['Street sign crisp.', 'Dashboard soft but usable.', 'Phone needs readers.']),
+  c('day.mono', 'Out and about \u00b7 monofocal', ['Street sign crisp.', 'Phone soft.', 'Ingredients label needs readers.']),
   c('day.toric', 'Out and about \u00b7 toric', ['Use the toggle: the sign with and without astigmatism correction.', 'Near and arm\u2019s length are the same as a monofocal.']),
-  c('day.edof', 'Out and about \u00b7 extended focus', ['Sign close to monofocal.', 'Dashboard clearer.', 'Phone readable for larger text; small text may need readers.']),
-  c('day.tri', 'Out and about \u00b7 trifocal', ['Sign, dashboard and phone all in focus.', 'Slightly less contrast than a monofocal.']),
+  c('day.edof', 'Out and about \u00b7 extended focus', ['Sign close to monofocal.', 'Phone clearer.', 'Ingredients label: small print may need readers.']),
+  c('day.tri', 'Out and about \u00b7 trifocal', ['Sign, phone and ingredients label all in focus.', 'Slightly less contrast than a monofocal.']),
 
   c('home.mono', 'At home \u00b7 monofocal', ['TV clear.', 'Computer soft: many people use computer glasses.', 'Pill bottle needs readers.']),
   c('home.toric', 'At home \u00b7 toric', ['TV captions sharper once astigmatism is corrected.', 'Computer and pill bottle as with a monofocal.']),
