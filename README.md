@@ -20,5 +20,5 @@ python3 -m http.server 8000
 - `js/script.js` – narration outline and the surgeon's own words, one entry per clip
 - `js/app.js` – rendering, controls and headset mode
 - `audio/` – recorded clips, named `<clip id>.mp3`
-- `SCRIPT.md` – narration worksheet, regenerated with `node tools/make-worksheet.mjs` (needs `"type": "module"`, or run from a module-aware setup)
+- `SCRIPT.md` – narration worksheet, regenerated with `node tools/make-worksheet.mjs`
 - `vendor/` – three.js
