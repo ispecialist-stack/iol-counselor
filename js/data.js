@@ -23,6 +23,7 @@ export const LENSES = {
     name: 'Standard monofocal',
     brand: '',
     short: 'Monofocal',
+    cost: 'No upgrade charge: this is the standard lens', // practice fee schedule, December 2026
     curve: [-0.12, -0.06, 0.06, 0.19, 0.29, 0.39],
     dimPenalty: 0.08,                    // AUTHORED
     veil: 0,                             // AUTHORED contrast loss
@@ -38,6 +39,7 @@ export const LENSES = {
     name: 'Toric (astigmatism-correcting)',
     brand: '',
     short: 'Toric',
+    cost: 'Upgrade: $2,000 per eye, paid to this practice, not covered by insurance', // practice fee schedule, December 2026
     curve: [-0.12, -0.06, 0.06, 0.19, 0.29, 0.39],
     dimPenalty: 0.08,
     veil: 0,
@@ -53,6 +55,7 @@ export const LENSES = {
     name: 'Extended depth of focus',
     brand: 'e.g. TECNIS PureSee',
     short: 'Extended focus',
+    cost: 'Upgrade: $3,800 per eye, paid to this practice, not covered by insurance', // practice fee schedule, December 2026
     curve: [-0.07, -0.02, 0.03, 0.10, 0.17, 0.28],
     dimPenalty: 0.10,
     veil: 0.02,
@@ -69,6 +72,7 @@ export const LENSES = {
     name: 'Trifocal',
     brand: 'e.g. Clareon PanOptix Pro',
     short: 'Trifocal',
+    cost: 'Upgrade: $3,800 per eye, paid to this practice, not covered by insurance', // practice fee schedule, December 2026
     curve: [-0.07, 0.03, 0.10, 0.03, 0.00, 0.03],
     dimPenalty: 0.12,
     veil: 0.07,

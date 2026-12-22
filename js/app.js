@@ -190,7 +190,8 @@ function drawInfo() {
   if (lensLabel(state.lens) !== L.name) { y += 34; c.font = `500 24px ${FONT}`; c.fillStyle = '#aeb6bf'; c.fillText(L.brand, M, y); }
   y += 42; c.font = `400 25px ${FONT}`; c.fillStyle = '#d5dae0';
   wrap(c, L.oneLine, W - 2 * M).forEach((ln) => { c.fillText(ln, M, y); y += 32; });
-  y += 14; c.font = `700 22px ${FONT}`; c.fillStyle = '#f0c36a'; c.fillText('OUT OF 100 PEOPLE IN THE FDA STUDY', M, y); y += 8;
+  y += 6; c.font = `600 23px ${FONT}`; c.fillStyle = '#9fe0b0'; wrap(c, L.cost, W - 2 * M).forEach((ln) => { c.fillText(ln, M, y); y += 29; });
+  y += 12; c.font = `700 22px ${FONT}`; c.fillStyle = '#f0c36a'; c.fillText('OUT OF 100 PEOPLE IN THE FDA STUDY', M, y); y += 8;
   const step = (W - 2 * M) / 50;
   const dots = (n, col) => { for (let i = 0; i < 100; i++) { c.fillStyle = i < n ? col : '#333a44'; c.beginPath(); c.arc(M + step / 2 + (i % 50) * step, y + 8 + Math.floor(i / 50) * step, step * 0.36, 0, 7); c.fill(); } y += 2 * step + 10; };
   L.facts.forEach((f) => {
