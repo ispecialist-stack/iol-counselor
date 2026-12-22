@@ -1,7 +1,7 @@
 import * as THREE from '../vendor/three.module.js';
 import { LENSES, LENS_ORDER, RANGES, RANGE_ORDER, EXAMPLE_ASTIGMATISM_D, SMEAR_ARCMIN_PER_D, lensLabel, curveAt, blurArcmin, snellen, residualCyl } from './data.js';
 import { SCENES, SCENE_ORDER, paintLight } from './scenes.js';
-import { clip } from './script.js';
+import { clip, DRAFTS } from './script.js';
 
 const DISCLAIMER = 'Illustration only. This is not a prediction of your vision. Results vary from person to person.';
 const EYE = 1.25;            // eye height the scene is built around, metres
@@ -229,6 +229,7 @@ function drawCaption() {
   capMesh.userData.tex.needsUpdate = true;
   const el = document.getElementById('caption');
   el.replaceChildren();
+  if (p.words && DRAFTS.includes(p.id)) el.append(Object.assign(document.createElement('p'), { className: 'todo', textContent: 'Draft for you to rewrite:' }));
   // On the page: your words first, then the outline as a working note. The headset shows only your words.
   el.append(Object.assign(document.createElement('p'), p.words ? { className: 'words', textContent: p.words } : { className: 'todo', textContent: `${p.title} \u2014 your words go here.` }));
   el.append(Object.assign(document.createElement('p'), { className: 'note', textContent: 'Outline (not shown to patients):' }));

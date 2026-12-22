@@ -12,7 +12,7 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> Hello, I’m [your name], and I’ll be your surgeon. I made this to help you get a feel for the lens choices in cataract surgery before we sit down together. You’re going to see four lens options in four everyday settings: out and about, at home, in a restaurant, and driving at night. What you see here is an illustration of what patients typically describe. It is not a preview of your own eyes. There is no wrong choice. The standard lens is a very good lens, it is covered by insurance, and it is always available to you. The other lenses cost extra, and I’ll show you what each one costs. Take your time, and look around.
 
 ## Three zones of vision  `zones`
 
@@ -262,4 +262,4 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> That’s everything I wanted to show you. This was meant to teach, not to recommend. The right lens for you depends on your eye measurements, the health of your eyes, and what you do day to day, and we’ll go through those together in the exam room. When we talk, tell me which of these scenes mattered most to you, and which trade-offs you could live with and which you couldn’t. Remember, I can tell you what’s typical, but I can’t tell you exactly what you’ll get. Bring your questions.

@@ -18,7 +18,7 @@ export const SCRIPT = [
     'What they are about to see: four lens options in four everyday settings.',
     'These are illustrations of what people typically describe, not a preview of their own eyes.',
     'There is no wrong choice; the standard lens is a good lens and is always available.',
-  ]),
+  ], 'Hello, I\u2019m [your name], and I\u2019ll be your surgeon. I made this to help you get a feel for the lens choices in cataract surgery before we sit down together. You\u2019re going to see four lens options in four everyday settings: out and about, at home, in a restaurant, and driving at night. What you see here is an illustration of what patients typically describe. It is not a preview of your own eyes. There is no wrong choice. The standard lens is a very good lens, it is covered by insurance, and it is always available to you. The other lenses cost extra, and I\u2019ll show you what each one costs. Take your time, and look around.'),
   c('zones', 'Three zones of vision', [
     'Distance, intermediate and near, with everyday examples of each.',
     'Computer use can be more demanding than typical intermediate tasks.',
@@ -83,7 +83,10 @@ export const SCRIPT = [
     'This was education, not a recommendation: the two of you decide together in the exam room.',
     'What will shape the recommendation: their eye measurements, eye health, and what they do day to day.',
     'Ask them to tell you which scenes mattered most to them.',
-  ]),
+  ], 'That\u2019s everything I wanted to show you. This was meant to teach, not to recommend. The right lens for you depends on your eye measurements, the health of your eyes, and what you do day to day, and we\u2019ll go through those together in the exam room. When we talk, tell me which of these scenes mattered most to you, and which trade-offs you could live with and which you couldn\u2019t. Remember, I can tell you what\u2019s typical, but I can\u2019t tell you exactly what you\u2019ll get. Bring your questions.'),
 ];
+
+// Clips whose words were drafted for the surgeon to rewrite. Remove an id once rewritten.
+export const DRAFTS = ['intro', 'closing'];
 
 export const clip = (id) => SCRIPT.find((s) => s.id === id);
