@@ -1,0 +1,255 @@
+# Narration worksheet
+
+Write or dictate your own words under each clip. The outline says what the clip should get across; it is never shown to patients.
+
+## Welcome  `intro`
+
+Outline:
+- Who you are and why you made this.
+- What they are about to see: four lens options in four everyday settings.
+- These are illustrations of what people typically describe, not a preview of their own eyes.
+- There is no wrong choice; the standard lens is a good lens and is always available.
+
+Your words:
+
+> _(to write)_
+
+## What this headset can and cannot show  `limits`
+
+Outline:
+- The headset is less sharp than a healthy eye, so small details are shown enlarged.
+- They are looking through their own cataract today, which adds blur and glare of its own.
+- Results vary from person to person: each lens has a better, a typical and a less favourable view.
+- The brain adapts to night-time rings over months for most people, but not for everyone.
+
+Your words:
+
+> _(to write)_
+
+## Standard monofocal  `lens.mono`
+
+Outline:
+- One focus, usually set for distance. Covered by insurance.
+- Expect sharp far vision; glasses for the computer and for reading.
+- FDA control-arm data: about 65 in 100 wore near glasses most or all of the time.
+- Night symptoms still happen: about 32 in 100 noticed halos at least rarely.
+
+Your words:
+
+> _(to write)_
+
+## Toric  `lens.toric`
+
+Outline:
+- What astigmatism is, in your words, and that this lens corrects it inside the eye.
+- About 72 in 100 ended within half a dioptre of target, against 50 in 100 without a toric.
+- About 44 in 100 saw 20/20 at distance without glasses, against 24 in 100 without.
+- The lens can rotate: a small number need it repositioned. Reading glasses are still expected.
+- Extra cost is not covered by insurance.
+
+Your words:
+
+> _(to write)_
+
+## Extended depth of focus  `lens.edof`
+
+Outline:
+- Stretches focus from far to arm’s length without rings in the lens.
+- Far vision close to a monofocal; computer and dashboard clearer.
+- Small print: about 41 in 100 still wore near glasses most or all of the time (65 in 100 with a monofocal).
+- Night symptoms were similar to a monofocal in the trial; dim-light vision was a little weaker.
+- Do not promise freedom from glasses or no halos. Extra cost is not covered by insurance.
+
+Your words:
+
+> _(to write)_
+
+## Trifocal  `lens.tri`
+
+Outline:
+- Splits light into far, arm’s-length and reading focus.
+- About 81 in 100 said they never needed glasses (8 in 100 with a monofocal).
+- About 43 in 100 rated starbursts moderate or severe; about 5 in 100 were bothered very much.
+- These figures are from the earlier PanOptix lens; the newer Pro has no separate trial data.
+- Reading in dim light is weaker. Caution for people who drive a lot at night. Extra cost is not covered.
+
+Your words:
+
+> _(to write)_
+
+## Out and about · monofocal  `day.mono`
+
+Outline:
+- Street sign crisp.
+- Dashboard soft but usable.
+- Phone needs readers.
+
+Your words:
+
+> _(to write)_
+
+## Out and about · toric  `day.toric`
+
+Outline:
+- Use the toggle: the sign with and without astigmatism correction.
+- Near and arm’s length are the same as a monofocal.
+
+Your words:
+
+> _(to write)_
+
+## Out and about · extended focus  `day.edof`
+
+Outline:
+- Sign close to monofocal.
+- Dashboard clearer.
+- Phone readable for larger text; small text may need readers.
+
+Your words:
+
+> _(to write)_
+
+## Out and about · trifocal  `day.tri`
+
+Outline:
+- Sign, dashboard and phone all in focus.
+- Slightly less contrast than a monofocal.
+
+Your words:
+
+> _(to write)_
+
+## At home · monofocal  `home.mono`
+
+Outline:
+- TV clear.
+- Computer soft: many people use computer glasses.
+- Pill bottle needs readers.
+
+Your words:
+
+> _(to write)_
+
+## At home · toric  `home.toric`
+
+Outline:
+- TV captions sharper once astigmatism is corrected.
+- Computer and pill bottle as with a monofocal.
+
+Your words:
+
+> _(to write)_
+
+## At home · extended focus  `home.edof`
+
+Outline:
+- TV clear.
+- Computer comfortable for most.
+- Pill-bottle fine print: likely readers.
+
+Your words:
+
+> _(to write)_
+
+## At home · trifocal  `home.tri`
+
+Outline:
+- TV, computer and pill bottle in focus for most people.
+
+Your words:
+
+> _(to write)_
+
+## Restaurant · monofocal  `dinner.mono`
+
+Outline:
+- Specials board fine.
+- Menu and wine list need readers, more so in dim light.
+
+Your words:
+
+> _(to write)_
+
+## Restaurant · toric  `dinner.toric`
+
+Outline:
+- Same as monofocal for the menu.
+- The board across the room is the difference.
+
+Your words:
+
+> _(to write)_
+
+## Restaurant · extended focus  `dinner.edof`
+
+Outline:
+- Wine list on the table readable.
+- Menu in the hand is harder in dim light: phone torch or readers.
+
+Your words:
+
+> _(to write)_
+
+## Restaurant · trifocal  `dinner.tri`
+
+Outline:
+- Most people read the menu, but dim light is this lens’s weak spot.
+- In the trial far fewer reached 20/25 near vision in dim light than in bright light.
+
+Your words:
+
+> _(to write)_
+
+## Night driving · monofocal  `night.mono`
+
+Outline:
+- Mild glow or starburst around lights is normal with any lens.
+- Dashboard is soft.
+
+Your words:
+
+> _(to write)_
+
+## Night driving · toric  `night.toric`
+
+Outline:
+- Uncorrected astigmatism streaks lights; the toric reduces that.
+- Dashboard as with a monofocal.
+
+Your words:
+
+> _(to write)_
+
+## Night driving · extended focus  `night.edof`
+
+Outline:
+- Lights look similar to a monofocal for most people.
+- Dashboard is clearer.
+- Low-light vision a little weaker for some.
+
+Your words:
+
+> _(to write)_
+
+## Night driving · trifocal  `night.tri`
+
+Outline:
+- Rings and starbursts around headlights are common.
+- Most people are not very bothered and it tends to ease over months; a few stay bothered.
+- Dashboard is clear.
+- Show the less favourable view here.
+
+Your words:
+
+> _(to write)_
+
+## What happens next  `closing`
+
+Outline:
+- This was education, not a recommendation: the two of you decide together in the exam room.
+- What will shape the recommendation: their eye measurements, eye health, and what they do day to day.
+- Ask them to tell you which scenes mattered most to them.
+
+Your words:
+
+> _(to write)_

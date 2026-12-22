@@ -1,0 +1,85 @@
+// Narration script. One entry per audio clip.
+//
+// HOW TO USE
+// - `cover` lists what the clip should get across and the figures that belong in it.
+//   It is an outline only and is never shown to patients.
+// - `words` is YOUR wording. Leave it empty until you have written it. Whatever is here is
+//   shown as the caption, exactly as written.
+// - When you have recorded a clip, save it as audio/<id>.mp3 and set `audio: true`.
+//
+// Figures come from FDA approval summaries: PureSee P980040/S176, original PanOptix
+// P040020/S087 (PanOptix Pro has no separate FDA trial data), and the TECNIS Toric study.
+
+const c = (id, title, cover) => ({ id, title, cover, words: '', audio: false });
+
+export const SCRIPT = [
+  c('intro', 'Welcome', [
+    'Who you are and why you made this.',
+    'What they are about to see: four lens options in four everyday settings.',
+    'These are illustrations of what people typically describe, not a preview of their own eyes.',
+    'There is no wrong choice; the standard lens is a good lens and is always available.',
+  ]),
+  c('limits', 'What this headset can and cannot show', [
+    'The headset is less sharp than a healthy eye, so small details are shown enlarged.',
+    'They are looking through their own cataract today, which adds blur and glare of its own.',
+    'Results vary from person to person: each lens has a better, a typical and a less favourable view.',
+    'The brain adapts to night-time rings over months for most people, but not for everyone.',
+  ]),
+
+  c('lens.mono', 'Standard monofocal', [
+    'One focus, usually set for distance. Covered by insurance.',
+    'Expect sharp far vision; glasses for the computer and for reading.',
+    'FDA control-arm data: about 65 in 100 wore near glasses most or all of the time.',
+    'Night symptoms still happen: about 32 in 100 noticed halos at least rarely.',
+  ]),
+  c('lens.toric', 'Toric', [
+    'What astigmatism is, in your words, and that this lens corrects it inside the eye.',
+    'About 72 in 100 ended within half a dioptre of target, against 50 in 100 without a toric.',
+    'About 44 in 100 saw 20/20 at distance without glasses, against 24 in 100 without.',
+    'The lens can rotate: a small number need it repositioned. Reading glasses are still expected.',
+    'Extra cost is not covered by insurance.',
+  ]),
+  c('lens.edof', 'Extended depth of focus', [
+    'Stretches focus from far to arm\u2019s length without rings in the lens.',
+    'Far vision close to a monofocal; computer and dashboard clearer.',
+    'Small print: about 41 in 100 still wore near glasses most or all of the time (65 in 100 with a monofocal).',
+    'Night symptoms were similar to a monofocal in the trial; dim-light vision was a little weaker.',
+    'Do not promise freedom from glasses or no halos. Extra cost is not covered by insurance.',
+  ]),
+  c('lens.tri', 'Trifocal', [
+    'Splits light into far, arm\u2019s-length and reading focus.',
+    'About 81 in 100 said they never needed glasses (8 in 100 with a monofocal).',
+    'About 43 in 100 rated starbursts moderate or severe; about 5 in 100 were bothered very much.',
+    'These figures are from the earlier PanOptix lens; the newer Pro has no separate trial data.',
+    'Reading in dim light is weaker. Caution for people who drive a lot at night. Extra cost is not covered.',
+  ]),
+
+  // Scene by lens. Keep each to two or three sentences.
+  c('day.mono', 'Out and about \u00b7 monofocal', ['Street sign crisp.', 'Dashboard soft but usable.', 'Phone needs readers.']),
+  c('day.toric', 'Out and about \u00b7 toric', ['Use the toggle: the sign with and without astigmatism correction.', 'Near and arm\u2019s length are the same as a monofocal.']),
+  c('day.edof', 'Out and about \u00b7 extended focus', ['Sign close to monofocal.', 'Dashboard clearer.', 'Phone readable for larger text; small text may need readers.']),
+  c('day.tri', 'Out and about \u00b7 trifocal', ['Sign, dashboard and phone all in focus.', 'Slightly less contrast than a monofocal.']),
+
+  c('home.mono', 'At home \u00b7 monofocal', ['TV clear.', 'Computer soft: many people use computer glasses.', 'Pill bottle needs readers.']),
+  c('home.toric', 'At home \u00b7 toric', ['TV captions sharper once astigmatism is corrected.', 'Computer and pill bottle as with a monofocal.']),
+  c('home.edof', 'At home \u00b7 extended focus', ['TV clear.', 'Computer comfortable for most.', 'Pill-bottle fine print: likely readers.']),
+  c('home.tri', 'At home \u00b7 trifocal', ['TV, computer and pill bottle in focus for most people.']),
+
+  c('dinner.mono', 'Restaurant \u00b7 monofocal', ['Specials board fine.', 'Menu and wine list need readers, more so in dim light.']),
+  c('dinner.toric', 'Restaurant \u00b7 toric', ['Same as monofocal for the menu.', 'The board across the room is the difference.']),
+  c('dinner.edof', 'Restaurant \u00b7 extended focus', ['Wine list on the table readable.', 'Menu in the hand is harder in dim light: phone torch or readers.']),
+  c('dinner.tri', 'Restaurant \u00b7 trifocal', ['Most people read the menu, but dim light is this lens\u2019s weak spot.', 'In the trial far fewer reached 20/25 near vision in dim light than in bright light.']),
+
+  c('night.mono', 'Night driving \u00b7 monofocal', ['Mild glow or starburst around lights is normal with any lens.', 'Dashboard is soft.']),
+  c('night.toric', 'Night driving \u00b7 toric', ['Uncorrected astigmatism streaks lights; the toric reduces that.', 'Dashboard as with a monofocal.']),
+  c('night.edof', 'Night driving \u00b7 extended focus', ['Lights look similar to a monofocal for most people.', 'Dashboard is clearer.', 'Low-light vision a little weaker for some.']),
+  c('night.tri', 'Night driving \u00b7 trifocal', ['Rings and starbursts around headlights are common.', 'Most people are not very bothered and it tends to ease over months; a few stay bothered.', 'Dashboard is clear.', 'Show the less favourable view here.']),
+
+  c('closing', 'What happens next', [
+    'This was education, not a recommendation: the two of you decide together in the exam room.',
+    'What will shape the recommendation: their eye measurements, eye health, and what they do day to day.',
+    'Ask them to tell you which scenes mattered most to them.',
+  ]),
+];
+
+export const clip = (id) => SCRIPT.find((s) => s.id === id);

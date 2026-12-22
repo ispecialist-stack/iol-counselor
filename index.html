@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IOL counselor prototype</title>
+<meta name="claude:search" content="A patient-education simulator for cataract lens implants. Choose a monofocal, toric, extended depth of focus or trifocal lens and see illustrative vision in four everyday scenes: daytime street, home, dim restaurant and night driving. Shows a range of outcomes, figures out of 100 people from FDA studies, and a narration outline. Dark 3D view that also runs in a VR headset. Also called an intraocular lens vision simulator.">
+<style>
+  /* One visual world: a dark viewing room, so the simulated scenes are the brightest thing on screen.
+     Layout: controls left, scene centre with narration under it, study figures right. */
+  :root {
+    color-scheme: dark;
+    --room: #0b0d10;
+    --panel: #12151a;
+    --raised: #262c35;
+    --ink: #f2f4f6;
+    --muted: #aeb6bf;
+    --accent: #6fb1ff;
+    --note: #f0c36a;
+    --body: "Atkinson Hyperlegible", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; }
+  body { background: var(--room); color: var(--ink); font: 16px/1.45 var(--body); display: grid; grid-template-rows: auto 1fr; }
+  header { display: flex; flex-wrap: wrap; gap: 6px 20px; align-items: baseline; padding: 10px 16px; border-bottom: 1px solid var(--raised); }
+  h1 { font-size: 18px; margin: 0; font-weight: 700; }
+  #where { color: var(--muted); }
+  .disclaimer { margin-left: auto; color: var(--note); font-size: 14px; }
+  main { display: grid; grid-template-columns: 270px minmax(0, 1fr) 300px; gap: 12px; padding: 12px 16px 16px; min-height: 0; }
+  #controls, aside { overflow-y: auto; min-height: 0; }
+  fieldset { border: 0; margin: 0 0 14px; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  legend { font-size: 12px; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 6px; }
+  button { font: inherit; color: var(--ink); background: var(--raised); border: 1px solid transparent; border-radius: 8px; padding: 8px 11px; cursor: pointer; }
+  button:hover { border-color: var(--muted); }
+  button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  button[aria-pressed="true"] { background: var(--accent); color: var(--room); font-weight: 700; }
+  button:disabled { opacity: .45; cursor: default; }
+  .readout { align-self: center; color: var(--note); padding: 0 4px; font-variant-numeric: tabular-nums; }
+  .centre { display: grid; grid-template-rows: minmax(260px, 1fr) auto; gap: 10px; min-height: 0; }
+  #stage { position: relative; min-height: 260px; border-radius: 10px; overflow: hidden; background: #000; }
+  #stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+  #caption { background: var(--panel); border-radius: 10px; padding: 12px 16px; max-height: 190px; overflow-y: auto; }
+  #caption p { margin: 0 0 6px; max-width: 70ch; }
+  #caption .words { font-size: 18px; }
+  #caption .todo { color: var(--note); font-weight: 700; }
+  #caption ul { margin: 0; padding-left: 20px; color: var(--muted); max-width: 75ch; }
+  aside { display: flex; flex-direction: column; gap: 10px; }
+  #info { width: 100%; height: auto; border-radius: 10px; }
+  .vr { background: var(--panel); border-radius: 10px; padding: 12px; }
+  .vr p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+  #vr { width: 100%; background: var(--accent); color: var(--room); font-weight: 700; }
+  @media (max-width: 980px) {
+    body { display: block; height: auto; }
+    main { grid-template-columns: 1fr; }
+    .centre { grid-template-rows: 56vh auto; }
+    .disclaimer { margin-left: 0; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>IOL counselor prototype</h1>
+  <span id="where"></span>
+  <span class="disclaimer">Illustration only. Not a prediction of your vision.</span>
+</header>
+<main>
+  <div id="controls"></div>
+  <div class="centre">
+    <div id="stage"></div>
+    <div id="caption" aria-live="polite"></div>
+  </div>
+  <aside>
+    <div class="vr">
+      <button id="vr" type="button">Enter headset view</button>
+      <p id="vrnote">Checking for a headset…</p>
+    </div>
+    <canvas id="info" width="640" height="980" aria-label="Study figures for the selected lens"></canvas>
+  </aside>
+</main>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
