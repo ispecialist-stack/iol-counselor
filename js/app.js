@@ -91,7 +91,7 @@ function groups() {
     { label: 'Rotate \u2212', act: () => { state.rot = Math.max(0, state.rot - 5); state.toricOn = true; } },
     { label: `${state.rot}\u00b0 off axis`, info: true },
     { label: 'Rotate +', act: () => { state.rot = Math.min(30, state.rot + 5); state.toricOn = true; } } ] });
-  g.push({ title: 'Narration', items: [['intro', 'Welcome'], ['zones', 'Three zones'], ['limits', 'About this headset'], ['lens', 'This lens'], ['scene', 'This scene'], ['closing', 'Next steps']]
+  g.push({ title: 'Narration', items: [['intro', 'Welcome'], ['zones', 'Three zones'], ['limits', 'Caveats'], ['lens', 'This lens'], ['scene', 'This scene'], ['closing', 'Next steps']]
     .map(([id, label]) => ({ label, active: state.narr === id, act: set('narr', id) })) });
   return g;
 }

@@ -24,7 +24,7 @@ Your words:
 
 > I like my patients to think of vision in three zones. Distance typically means watching TV, looking across a room, or anything outdoors, such as hiking, driving or sports. Near is a second category of vision, which involves reading, especially with your arms at 90 degrees, and looking at labels with small fonts, such as serial numbers, pill bottles or small ingredients. Intermediate is the third category. This includes countertop-level vision, such as chopping vegetables, and dashboard level in your car. It often includes checking your phone, as most people don’t do that with their arms very close. It can include computer use, but some forms of computer vision are more stringent than typical intermediate use.
 
-## What this headset can and cannot show  `limits`
+## Caveats, and what this headset can show  `limits`
 
 Outline:
 - The headset is less sharp than a healthy eye, so small details are shown enlarged.
@@ -34,7 +34,7 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> I can tell you what’s typical, but I can’t tell you exactly what you’ll get. In medicine, and in surgery as a part of medicine, there are exceptions to every rule.
 
 ## Standard monofocal  `lens.mono`
 
@@ -72,7 +72,7 @@ Outline:
 
 Your words:
 
-> The PureSee extended depth of focus implant will often give you two of the three zones.
+> The PureSee extended depth of focus implant will often give you two of the three zones. Typically, patients can see their computer, check emails and do word processing. But for engineers or other people doing very high acuity work where every font and every pixel may matter, such as looking into CAD drawings or detailed spreadsheets, you may still need some light magnification, though not everybody does.
 
 ## Trifocal  `lens.tri`
 
@@ -85,7 +85,7 @@ Outline:
 
 Your words:
 
-> _(to write)_
+> The PanOptix Pro multifocal implant typically gives you all three zones of vision. Of course, there are exceptions to that, and even very close working distances may have some limitations. But most often, patients can read in adequate lighting. That said, side effects are more prominent, and the prototypical side effect is the halo. Halos are very common to experience at night. Having said that, the vast majority of patients find the halos and other side effects reasonably tolerable and feel like the juice is worth the squeeze. But for some patients, the halos at night are a source of problems and can cause loss of confidence driving at night. Additionally, very rarely, patients do notice halos or other side effects even during the day. In general, I think some of my happiest patients have the PanOptix multifocal lens, and some of my least happy patients have that implant.
 
 ## Out and about · monofocal  `day.mono`
 

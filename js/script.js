@@ -23,12 +23,12 @@ export const SCRIPT = [
     'Distance, intermediate and near, with everyday examples of each.',
     'Computer use can be more demanding than typical intermediate tasks.',
   ], 'I like my patients to think of vision in three zones. Distance typically means watching TV, looking across a room, or anything outdoors, such as hiking, driving or sports. Near is a second category of vision, which involves reading, especially with your arms at 90 degrees, and looking at labels with small fonts, such as serial numbers, pill bottles or small ingredients. Intermediate is the third category. This includes countertop-level vision, such as chopping vegetables, and dashboard level in your car. It often includes checking your phone, as most people don\u2019t do that with their arms very close. It can include computer use, but some forms of computer vision are more stringent than typical intermediate use.'),
-  c('limits', 'What this headset can and cannot show', [
+  c('limits', 'Caveats, and what this headset can show', [
     'The headset is less sharp than a healthy eye, so small details are shown enlarged.',
     'They are looking through their own cataract today, which adds blur and glare of its own.',
     'Results vary from person to person: each lens has a better, a typical and a less favourable view.',
     'The brain adapts to night-time rings over months for most people, but not for everyone.',
-  ]),
+  ], 'I can tell you what\u2019s typical, but I can\u2019t tell you exactly what you\u2019ll get. In medicine, and in surgery as a part of medicine, there are exceptions to every rule.'),
 
   c('lens.mono', 'Standard monofocal', [
     'One focus, usually set for distance. Covered by insurance.',
@@ -49,14 +49,14 @@ export const SCRIPT = [
     'Small print: about 41 in 100 still wore near glasses most or all of the time (65 in 100 with a monofocal).',
     'Night symptoms were similar to a monofocal in the trial; dim-light vision was a little weaker.',
     'Do not promise freedom from glasses or no halos. Extra cost is not covered by insurance.',
-  ], 'The PureSee extended depth of focus implant will often give you two of the three zones.'),
+  ], 'The PureSee extended depth of focus implant will often give you two of the three zones. Typically, patients can see their computer, check emails and do word processing. But for engineers or other people doing very high acuity work where every font and every pixel may matter, such as looking into CAD drawings or detailed spreadsheets, you may still need some light magnification, though not everybody does.'),
   c('lens.tri', 'Trifocal', [
     'Splits light into far, arm\u2019s-length and reading focus.',
     'About 81 in 100 said they never needed glasses (8 in 100 with a monofocal).',
     'About 43 in 100 rated starbursts moderate or severe; about 5 in 100 were bothered very much.',
     'These figures are from the earlier PanOptix lens; the newer Pro has no separate trial data.',
     'Reading in dim light is weaker. Caution for people who drive a lot at night. Extra cost is not covered.',
-  ]),
+  ], 'The PanOptix Pro multifocal implant typically gives you all three zones of vision. Of course, there are exceptions to that, and even very close working distances may have some limitations. But most often, patients can read in adequate lighting. That said, side effects are more prominent, and the prototypical side effect is the halo. Halos are very common to experience at night. Having said that, the vast majority of patients find the halos and other side effects reasonably tolerable and feel like the juice is worth the squeeze. But for some patients, the halos at night are a source of problems and can cause loss of confidence driving at night. Additionally, very rarely, patients do notice halos or other side effects even during the day. In general, I think some of my happiest patients have the PanOptix multifocal lens, and some of my least happy patients have that implant.'),
 
   // Scene by lens. Keep each to two or three sentences.
   c('day.mono', 'Out and about \u00b7 monofocal', ['Street sign crisp.', 'Phone soft.', 'Ingredients label needs readers.']),

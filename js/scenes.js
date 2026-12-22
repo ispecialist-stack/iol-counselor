@@ -109,8 +109,12 @@ function computer(ctx, W, H, ppa) {
   text(ctx, 'Your appointment is confirmed', 40, 200, am(2.4, d) * ppa, { color: '#111', weight: 700 });
   const body = ['Thank you for scheduling with us.', 'Please arrive 15 minutes early', 'and bring your insurance card.', 'Parking is free in Lot B.'];
   body.forEach((l, i) => text(ctx, l, 40, 290 + i * 78, am(2.0, d) * ppa, { color: '#222' }));
-  text(ctx, 'To reschedule, call 555-0142 before 4 PM the day prior.', 40, 640, am(1.3, d) * ppa, { color: '#555' });
-  text(ctx, 'This message was sent from an unmonitored address.', 40, 700, am(1.0, d) * ppa, { color: '#777' });
+  // a detailed spreadsheet, for the "every pixel matters" kind of computer work
+  ctx.fillStyle = '#f3f6f9'; ctx.fillRect(40, 590, W - 80, 150); ctx.strokeStyle = '#c3cad2'; ctx.lineWidth = 2;
+  for (let r = 0; r <= 3; r++) { ctx.beginPath(); ctx.moveTo(40, 590 + r * 50); ctx.lineTo(W - 40, 590 + r * 50); ctx.stroke(); }
+  for (let k = 0; k <= 6; k++) { ctx.beginPath(); ctx.moveTo(40 + k * (W - 80) / 6, 590); ctx.lineTo(40 + k * (W - 80) / 6, 740); ctx.stroke(); }
+  [['Q3-0417', '1,284.50', '38.6%', '0.0812', '6,903', 'B-118'], ['Q3-0418', '1,248.05', '36.8%', '0.0821', '6,930', 'B-181'], ['Q3-0419', '1,284.05', '38.3%', '0.0182', '9,603', 'R-118']]
+    .forEach((row, r) => row.forEach((v, k) => text(ctx, v, 50 + k * (W - 80) / 6, 626 + r * 50, am(1.0, d) * ppa, { color: '#222' })));
 }
 
 function pills(ctx, W, H, ppa) {
@@ -271,7 +275,7 @@ export const SCENES = {
     name: 'At home', sub: 'Room light', backdrop: bdHome,
     cards: [
       { id: 'tv', label: 'Television', zone: 'Distance', where: '10 ft across the room', dist: 3, patch: 400, paint: tv },
-      { id: 'pc', label: 'Computer', zone: 'Intermediate', where: '26 in', dist: 0.66, patch: 400, paint: computer },
+      { id: 'pc', label: 'Computer', zone: 'Intermediate', where: 'email and a spreadsheet, 26 in', dist: 0.66, patch: 400, paint: computer },
       { id: 'pills', label: 'Pill bottle', zone: 'Near', where: '16 in', dist: 0.4, patch: 300, paint: pills },
     ],
   },
